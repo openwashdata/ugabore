@@ -1,0 +1,38 @@
+{
+  "title": "Borehole repair data from central Uganda",
+  "description": "<p>Data set about borehole repair records from the borehole operation and maintenance company operating in central Uganda. Population data is picked as an interview from a representative of the Local Water User Committees (LWUCs). The data on the technical specifications about the borehole is picked from the borehole records file from the company.<\/p><p>Explore the data on a curated website: <a href=\"https://openwashdata.github.io/ugabore/\">https://openwashdata.github.io/ugabore/<\/a><\/p>",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Götschmann, Margaux",
+      "orcid": "0009-0002-2567-3343"
+    },
+    {
+      "name": "Lwere, Joseph",
+      "orcid": "0009-0009-7113-2303"
+    },
+    {
+      "name": "Schöbitz, Lars",
+      "orcid": "0000-0003-2196-5015"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["open data", "washdata", "boreholes", "borehole repair", "operation and maintenance", "groundwater", "water supply", "Uganda"],
+  "version": "0.0.1",
+  "communities": [
+    {
+      "identifier": "openwashdata"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/openwashdata/ugabore",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://openwashdata.github.io/ugabore/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}
